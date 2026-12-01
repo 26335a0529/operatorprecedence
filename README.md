@@ -1,6 +1,4 @@
 # operatorprecedence
-# Operator Precedence
-
 a = 5 + 3 * 2
 b = 2 * 3 ** 2
 c = 2 ** 3 ** 2
